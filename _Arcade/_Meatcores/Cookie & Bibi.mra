@@ -64,5 +64,5 @@
     <dip name="Winning Rounds (VS Mode)" bits="14" ids="1,2" values="0,1" />
     <dip name="Demo Sounds" bits="15" ids="Off,On" values="1,0" />
   </switches>
-  <buttons names="Fire,Button 2,-,Start,Coin,Pause" default="A,B,X,Start,Select,R" count="2" />
+  <buttons names="Fire,Button 2,-,Start,Coin,Pause" default="A,B,Start,Select,R" count="2" />
 </misterromdescription>

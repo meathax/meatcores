@@ -19,7 +19,7 @@
         <dip name="Bonus Life" bits="9,10" ids="50k only,50k 100k 100k+,30k 70k 70k+,30k 50k 50k+" />
         <dip name="Difficulty" bits="11,12" ids="Hardest,Very Hard,Hard,Normal" />
     </switches>
-    <buttons names="Shoot,Bomb,Select,-,-,Start,Coin,Service,Pause" default="A,B,X,-,-,Start,Select,-,-" />
+    <buttons names="Shoot,Bomb,Select,-,-,Start,Coin,Service,Pause" default="A,B,X,Start,Select,-,-" />
     <rom index="1">
         <part>00</part>
     </rom>

@@ -42,5 +42,5 @@
     <dip name="Unknown DSW 7" bits="6" ids="On,Off" />
     <dip name="Test" bits="7" ids="On,Off" />
   </switches>
-  <buttons names="Attack,Jump,Magic,-,Start,Coin,Pause,Service Credit,Service Menu" default="A,B,X,-,Start,Select,L,-,-" />
+  <buttons names="Attack,Jump,Magic,-,Start,Coin,Pause,Service Credit,Service Menu" default="A,B,X,Start,Select,L,-,-" />
 </misterromdescription>

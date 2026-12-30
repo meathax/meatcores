@@ -21,7 +21,7 @@
         <dip name="Invulnerability (Cheat)" bits="14" ids="On,Off" />
         <dip name="Allow Continue" bits="15" ids="No,Yes" />
     </switches>
-    <buttons names="Shoot,Jump,Power-Up,-,-,Start,Coin,Service,Pause" default="A,B,X,-,-,Start,Select,-,-" />
+    <buttons names="Shoot,Jump,Power-Up,-,-,Start,Coin,Service,Pause" default="A,B,X,Start,Select,-,-" />
     <rom index="1">
         <part>40</part>
     </rom>

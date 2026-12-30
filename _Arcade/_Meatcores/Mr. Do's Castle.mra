@@ -19,7 +19,7 @@
 	<players>2</players>
 	<joystick>4-way</joystick>
 	<num_buttons>1</num_buttons>
-	<buttons names="Hammer,-,Start 1P,Start 2P,Coin 1,Coin 2,Service Mode,Pause,-,-,-,-,Service Credit" default="A,-,Start,Select,R,L,X,Y,-,-,-,-,-" />
+	<buttons names="Hammer,-,Start 1P,Start 2P,Coin 1,Coin 2,Service Mode,Pause,-,-,-,-,Service Credit" default="A,Start,Select,R,L,X,Y,-" />
 
 	<switches default="DF,FF">
 		<dip bits="0,1" name="Difficulty" ids="Hardest,Hard,Medium,Easy"/>

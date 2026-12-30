@@ -7,7 +7,7 @@
     <year>1984</year>
     <manufacturer>Sun Electronics</manufacturer>
     <orientation>horizontal</orientation>
-    <buttons names="Flip Tile,-,Start 2P,Start 1P,Coin,Service,Pause,Service Mode" default="A,B,R,Start,Select,X,L,Y" />
+    <buttons names="Flip Tile,-,Start 2P,Start 1P,Coin,Service,Pause,Service Mode" default="A,R,Start,Select,X,L,Y" />
     <switches page_id="1" page_name="DIP Switches" base="0" default="02,70">
         <dip name="Lives" bits="0" ids="3,5" />
         <dip name="Cabinet" bits="1" ids="Cocktail,Upright" />

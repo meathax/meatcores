@@ -19,7 +19,7 @@
         <dip name="Allow Continue" bits="12" ids="No,Yes" />
         <dip name="No Key for Door (Cheat)" bits="14" ids="On,Off" />
     </switches>
-    <buttons names="Sword,Jump,-,-,-,Start,Coin,Service,Pause" default="A,B,-,-,-,Start,Select,-,-" />
+    <buttons names="Sword,Jump,-,-,-,Start,Coin,Service,Pause" default="A,B,Start,Select,-,-" />
     <rom index="1">
         <part>0B</part>
     </rom>
