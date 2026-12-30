@@ -20,7 +20,7 @@
         <dip name="Allow Continue" bits="12" ids="No,Yes" />
         <dip name="Bonus Life" bits="13" ids="100k and 200k,50k and 150k" />
     </switches>
-    <buttons names="Fire,Missile,-,-,-,Start,Coin,Service,Pause" default="A,B,-,-,-,Start,Select,-,-" />
+    <buttons names="Fire,Missile,-,-,-,Start,Coin,Service,Pause" default="A,B,Start,Select,-,-" />
     <rom index="1">
         <part>41</part>
     </rom>

@@ -18,7 +18,7 @@
         <dip name="Difficulty" bits="10,11" ids="Hardest,Hard,Easy,Normal" />
         <dip name="Allow Continue" bits="12" ids="Yes,No" />
     </switches>
-    <buttons names="Throw Weapon,Fire Cannon,-,Turn Left,Turn Right,Start,Coin,Service,Pause" default="A,B,-,L,R,Start,Select,-,-" />
+    <buttons names="Throw Weapon,Fire Cannon,-,Turn Left,Turn Right,Start,Coin,Service,Pause" default="A,B,L,R,Start,Select,-,-" />
     <rom index="1">
         <part>01</part>
     </rom>

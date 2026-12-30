@@ -20,7 +20,7 @@
         <dip name="After Stage 10" bits="13" ids="Game Over,Back to Stage 1" />
         <dip name="Allow Continue" bits="15" ids="No,Yes" />
     </switches>
-    <buttons names="Fire,Bomb,-,-,-,Start,Coin,Service,Pause" default="A,B,-,-,-,Start,Select,-,-" />
+    <buttons names="Fire,Bomb,-,-,-,Start,Coin,Service,Pause" default="A,B,Start,Select,-,-" />
     <rom index="1">
         <part>06</part>
     </rom>

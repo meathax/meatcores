@@ -17,7 +17,7 @@
         <dip name="Allow Continue" bits="14" ids="Yes,No" />
         <dip name="Energy Bonus" bits="15" ids="+25%,None" />
     </switches>
-    <buttons names="Fire,Beam,-,-,-,Start,Coin,Service,Pause" default="A,B,-,-,-,Start,Select,-,-" />
+    <buttons names="Fire,Beam,-,-,-,Start,Coin,Service,Pause" default="A,B,Start,Select,-,-" />
     <rom index="1">
         <part>09</part>
     </rom>

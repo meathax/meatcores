@@ -16,7 +16,7 @@
         <dip name="Difficulty" bits="12,13" ids="Hardest,Very Hard,Hard,Normal" />
         <dip name="Demo Sounds" bits="15" ids="On,Off" />
     </switches>
-    <buttons names="Shoot,Change Member,-,-,-,Start,Coin,Service,Pause" default="A,B,-,-,-,Start,Select,-,-" />
+    <buttons names="Shoot,Change Member,-,-,-,Start,Coin,Service,Pause" default="A,B,Start,Select,-,-" />
     <rom index="1">
         <part>03</part>
     </rom>

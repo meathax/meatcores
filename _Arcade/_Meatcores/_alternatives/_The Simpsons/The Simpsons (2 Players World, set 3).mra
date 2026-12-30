@@ -8,7 +8,7 @@
   <rbf>Arcade-Simpsons</rbf>
   <mameversion>0289</mameversion>
   <rotation>horizontal</rotation>
-  <buttons names="Attack,Jump,-,Start,Coin,Pause,Service,Test" default="A,B,-,Start,Select,R,L,X" />
+  <buttons names="Attack,Jump,-,Start,Coin,Pause,Service,Test" default="A,B,Start,Select,R,L,X" />
   <rom index="0" zip="simpsons2p3.zip|simpsons.zip" md5="None" address="0x30000000">
     <part>00 00 00 00</part>
     <part name="072-g02.16c" crc="580ce1d6" />
